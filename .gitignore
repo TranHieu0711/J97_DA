@@ -1,0 +1,7 @@
+.env
+python-get-data/data/*.csv
+logs/
+__pycache__/
+.venv/
+profiles.yml
+
